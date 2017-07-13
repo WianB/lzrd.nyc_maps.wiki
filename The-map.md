@@ -1,1 +1,1 @@
-![The Map](i.imgur.com/yr0Wpki.png)
+![The Map](http://i.imgur.com/yr0Wpki.png)
